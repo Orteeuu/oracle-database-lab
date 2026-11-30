@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E051 hora=2026-11-30T21:10:29Z origen=t6/INC-606_verificar
+== EVIDENCIA contenedor=fcb0efb17922 dbid=1509902213 arranque=2026-11-30T20:49:42 scn=12628524
+== INC-606 · verificar · alumno E051 · semilla 51
+OK    Incidente INC-606 roto para E051 (semilla 51) el 2026-11-30 21:10 · modo de rotura INVISIBLE
+FALLO IX_T6_PED_CP: VALID y INVISIBLE
+FALLO La V2 de la aplicación vuelve a usar IX_T6_PED_CP
+FALLO Lecturas por búsqueda: 5295
